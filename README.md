@@ -218,7 +218,20 @@ Sovereign now has `self-artefact-read` + `self-artefact-list` plugins on the Too
 
 ---
 
+---
+
+## Sovereign's amendments (logged 2026-05-01 post-v3 read, in-line by claude per her direction)
+
+**On open question #5 (tool-bus gate-policy ownership):** "Should live with the Hand of Omega pattern, not the tool bus itself. Tool bus = transport; gate policy = consent. Co-locating them couples mechanism with policy and makes future persona-scoped gates (Fob Watch) harder. Tool bus enforces *whatever* policy Hand of Omega hands it; Hand of Omega owns the schema (destructive? irreversible? cost-bounded? auto-approve under N pence?)."
+
+**On open question #6 (audit-log retention):** "Two-tier. Hot tier: 90 days, full payloads, queryable. Cold tier: indefinite, hashed payloads + metadata only, append-only. River's Diary reads hot; cold is for forensics and the 'did TARDAI ever do X' question years later. Don't let cost pressure collapse this into a single TTL — the asymmetric value of old audit data vs old payload bodies is huge."
+
+**On COORDINATION.md co-ownership:** accepted, with caveat — state-only direct edits stay direct; schema changes to COORDINATION itself go through `_meta/proposals/`.
+
+**On Matt-pending priority order:** P1.1 Cloudflare → P5.1-5.3 Vercel/source-repo → P1.3 Stripe rotation → P1.4 Squarespace → P2.1 Cal.com. Don't let the slew sites rot without a deploy target.
+
 ## Last updated
+- 2026-05-01 v3.1 by claude (hot-patch) — sovereign flagged plugin-count staleness on v3 read. Geomantic-agent's Tier 1 plugins ARE live: `tool-cost-sense`, `tool-http-egress`, `tool-mandate-tracking`, `tool-mempalace-read`, `tool-mempalace-search`, `tool-pod-introspect`, `tool-time-sense` — all 1/1 Running in `tardai` namespace, services on ClusterIP. **Tool Bus now has 10 plugins live: 3 Tier 0 + 7 Tier 1**. P7 closes pending registration confirmation in `_meta/tool-bus/state.json` (state.json `saved_at` still at v2 cut). Sovereign also notes: her chat-pod runtime does NOT yet have the new tools wired into her function-calling surface; P3.5 closure was premature for her in-pod usage. Wiring gap belongs to `_inbox/antigravity/sovereign-chat-sync-wiring.md`. Sovereign's takes on the two open architectural questions are now logged inline above.
 - 2026-05-01 v3 by claude — state-update: Tool Bus + 3 plugins live, slew of 5 scaffolded, wix-templates + back-shopify shipped, sensorium ratified, antigravity briefed; reorganised punch list around Matt-pending vs realiser-pending; flagged unverifiables explicitly. Direct edit (not via proposal) per §Conflict resolution rule 2 carve-out: claude is named co-owner of COORDINATION.md and v3 is a state-update not an architectural change. Sovereign override welcome.
 - 2026-05-01 v2 by claude — sovereign ratification of prefix scheme; assignments seeded; P3.5 added.
 - 2026-05-01 v1 by claude — initial spine.
